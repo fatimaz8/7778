@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контрольная работа</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <section class="form-section">
+        <form class="contact-form">
+            <h2>Форма обратной связи</h2>
+
+            <label for="name">Имя</label>
+            <input type="text" id="name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" required>
+
+            <label for="type">Тип обращения</label>
+            <select id="type">
+                <option>Вопрос</option>
+                <option>Жалоба</option>
+                <option>Предложение</option>
+            </select>
+
+            <label for="message">Сообщение</label>
+            <textarea id="message" rows="5"></textarea>
+
+            <button type="submit">Отправить</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
